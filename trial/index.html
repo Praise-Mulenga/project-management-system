@@ -16,12 +16,331 @@
                     <th>Credential</th>
                 </tr>
             </thead>
+            #Systems Engineering
             <tbody>
                 <tr class="undergraduate-item" onclick="toggleUndergraduate(this)">
                     <td>
                         <div class="undergraduate-item-title">
                             <h3 class="program-name">Computer Science</h3>
                             <p class="program-major">Computer Systems Engineering</p>
+                        </div>
+                    </td>
+                    <td>BSc</td>
+                </tr>
+                <tr class="undergraduate-dropdown">
+                    <td colspan="2">
+                        <div class="dropdown-content">
+                            <div class="overview">
+                                <h1 class="overview-header">Overview</h1>
+                            </div>
+                            <div class="overview-content">
+                                <p>This program provides a comprehensive foundation in computer science, focusing on both theoretical and practical aspects of computing.</p>
+                            </div>
+                            <div class="Courses">
+                                <h1 class="course-header">Courses</h1>
+                                <div class="year-toggle-container">
+                                    <ul class="year-toggle-list">
+                                        <li class="year-toggle-item active" onclick="toggleYear(1, this)">Year 1</li>
+                                        <li class="year-toggle-item" onclick="toggleYear(2, this)">Year 2</li>
+                                        <li class="year-toggle-item" onclick="toggleYear(3, this)">Year 3</li>
+                                        <li class="year-toggle-item" onclick="toggleYear(4, this)">Year 4</li>
+                                    </ul>
+                                    <div class="year-content" id="year-1-content">
+                                        <h4>Year 1</h4>
+                                        <table class="semester-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Semester 1</th>
+                                                    <th>Semester 2</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS101: Introduction to Programming</li>
+                                                            <li>MATH101: Calculus I</li>
+                                                            <li>PHYS101: Physics I</li>
+                                                            <li>ENG101: Technical Writing</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS102: Data Structures</li>
+                                                            <li>MATH102: Calculus II</li>
+                                                            <li>PHYS102: Physics II</li>
+                                                            <li>CS103: Discrete Mathematics</li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="year-content" id="year-2-content" style="display: none;">
+                                        <h4>Year 2</h4>
+                                        <table class="semester-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Semester 1</th>
+                                                    <th>Semester 2</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS201: Algorithms</li>
+                                                            <li>CS202: Computer Organization</li>
+                                                            <li>MATH201: Linear Algebra</li>
+                                                            <li>CS203: Software Engineering I</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS204: Operating Systems</li>
+                                                            <li>CS205: Database Systems</li>
+                                                            <li>STAT201: Probability and Statistics</li>
+                                                            <li>CS206: Software Engineering II</li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="year-content" id="year-3-content" style="display: none;">
+                                        <h4>Year 3</h4>
+                                        <table class="semester-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Semester 1</th>
+                                                    <th>Semester 2</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS301: Computer Networks</li>
+                                                            <li>CS302: Artificial Intelligence</li>
+                                                            <li>CS303: Theory of Computation</li>
+                                                            <li>CS304: Elective I</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS305: Compiler Design</li>
+                                                            <li>CS306: Machine Learning</li>
+                                                            <li>CS307: Elective II</li>
+                                                            <li>CS308: Project Management</li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="year-content" id="year-4-content" style="display: none;">
+                                        <h4>Year 4</h4>
+                                        <table class="semester-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Semester 1</th>
+                                                    <th>Semester 2</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS401: Distributed Systems</li>
+                                                            <li>CS402: Cybersecurity</li>
+                                                            <li>CS403: Elective III</li>
+                                                            <li>CS404: Capstone Project I</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS405: Cloud Computing</li>
+                                                            <li>CS406: Elective IV</li>
+                                                            <li>CS407: Capstone Project II</li>
+                                                            <li>CS408: Professional Ethics</li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+            #Software Engineering
+            <tbody>
+                <tr class="undergraduate-item" onclick="toggleUndergraduate(this)">
+                    <td>
+                        <div class="undergraduate-item-title">
+                            <h3 class="program-name">Computer Science</h3>
+                            <p class="program-major">Computer Software Engineering</p>
+                        </div>
+                    </td>
+                    <td>BSc</td>
+                </tr>
+                <tr class="undergraduate-dropdown">
+                    <td colspan="2">
+                        <div class="dropdown-content">
+                            <div class="overview">
+                                <h1 class="overview-header">Overview</h1>
+                            </div>
+                            <div class="overview-content">
+                                <p>This program provides a comprehensive foundation in computer science, focusing on both theoretical and practical aspects of computing.</p>
+                            </div>
+                            <div class="Courses">
+                                <h1 class="course-header">Courses</h1>
+                                <div class="year-toggle-container">
+                                    <ul class="year-toggle-list">
+                                        <li class="year-toggle-item active" onclick="toggleYear(1, this)">Year 1</li>
+                                        <li class="year-toggle-item" onclick="toggleYear(2, this)">Year 2</li>
+                                        <li class="year-toggle-item" onclick="toggleYear(3, this)">Year 3</li>
+                                        <li class="year-toggle-item" onclick="toggleYear(4, this)">Year 4</li>
+                                    </ul>
+                                    <div class="year-content" id="year-1-content">
+                                        <h4>Year 1</h4>
+                                        <table class="semester-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Semester 1</th>
+                                                    <th>Semester 2</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS101: Introduction to Programming</li>
+                                                            <li>MATH101: Calculus I</li>
+                                                            <li>PHYS101: Physics I</li>
+                                                            <li>ENG101: Technical Writing</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS102: Data Structures</li>
+                                                            <li>MATH102: Calculus II</li>
+                                                            <li>PHYS102: Physics II</li>
+                                                            <li>CS103: Discrete Mathematics</li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="year-content" id="year-2-content" style="display: none;">
+                                        <h4>Year 2</h4>
+                                        <table class="semester-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Semester 1</th>
+                                                    <th>Semester 2</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS201: Algorithms</li>
+                                                            <li>CS202: Computer Organization</li>
+                                                            <li>MATH201: Linear Algebra</li>
+                                                            <li>CS203: Software Engineering I</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS204: Operating Systems</li>
+                                                            <li>CS205: Database Systems</li>
+                                                            <li>STAT201: Probability and Statistics</li>
+                                                            <li>CS206: Software Engineering II</li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="year-content" id="year-3-content" style="display: none;">
+                                        <h4>Year 3</h4>
+                                        <table class="semester-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Semester 1</th>
+                                                    <th>Semester 2</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS301: Computer Networks</li>
+                                                            <li>CS302: Artificial Intelligence</li>
+                                                            <li>CS303: Theory of Computation</li>
+                                                            <li>CS304: Elective I</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS305: Compiler Design</li>
+                                                            <li>CS306: Machine Learning</li>
+                                                            <li>CS307: Elective II</li>
+                                                            <li>CS308: Project Management</li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="year-content" id="year-4-content" style="display: none;">
+                                        <h4>Year 4</h4>
+                                        <table class="semester-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Semester 1</th>
+                                                    <th>Semester 2</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS401: Distributed Systems</li>
+                                                            <li>CS402: Cybersecurity</li>
+                                                            <li>CS403: Elective III</li>
+                                                            <li>CS404: Capstone Project I</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td>
+                                                        <ul>
+                                                            <li>CS405: Cloud Computing</li>
+                                                            <li>CS406: Elective IV</li>
+                                                            <li>CS407: Capstone Project II</li>
+                                                            <li>CS408: Professional Ethics</li>
+                                                        </ul>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+            #Networking
+            <tbody>
+                <tr class="undergraduate-item" onclick="toggleUndergraduate(this)">
+                    <td>
+                        <div class="undergraduate-item-title">
+                            <h3 class="program-name">Computer Science</h3>
+                            <p class="program-major">Computer Networking</p>
                         </div>
                     </td>
                     <td>BSc</td>
