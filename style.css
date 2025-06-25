@@ -1,0 +1,214 @@
+/* styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Yantramanav:wght@100;300;400;500;700;900&display=swap');
+
+/* Header Styling */
+header {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 10px 20px; 
+    background-color: #06923E; 
+    position: relative; /* Ensure header is positioned for absolute children */
+}
+
+/* Logo Area */
+.Logo-head {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px; 
+    height: auto;
+    display: block; 
+}
+
+.vertical-divider {
+    width: 1px;
+    height: 30px; /* Adjust as needed */
+    background-color: #ccc; /* Example divider color */
+    margin: 0 15px; /* Space around the divider */
+}
+
+.logo-text h1 {
+    margin: 0; /* Remove default margin for the h1 */
+    font-size: 2em; /* Adjust as needed */
+    color: #333; /* Example text color */
+}
+
+/* Navigation Bar Styling */
+.nav-bar {
+    display: flex; /* Arrange navigation lists horizontally */
+    align-items: center; /* Vertically align navigation lists */
+    font-size: 1.1em; /* Add this line */
+}
+
+.nav-bar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; /* Arrange list items (dropdowns) horizontally */
+    align-items: center; /* Vertically align dropdowns */
+    margin-left: 15px; /* Space between navigation lists */
+}
+
+.nav-bar ul:first-child {
+    margin-left: 20px; /* Space between logo and first nav list */
+}
+
+.nav-bar ul li {
+    position: relative; /* For dropdown positioning */
+    margin-left: 0; /* Remove default left margin for items within each ul */
+}
+
+.nav-bar ul li .dropbtn {
+    font-size: 0.8em; 
+    font-weight: 700;
+}
+
+.local-navigation__item a {
+    text-decoration: none;
+    color: #555; /* Example link color */
+    padding: 10px;
+    display: block; /* Make the whole area clickable */
+}
+
+/* Dropdown Styling */
+.dropdown {
+    position: relative; /* Change back to relative for proper dropdown positioning */
+    margin-left: 15px; /* Space between dropdown buttons */
+}
+
+.dropdown:first-child {
+    margin-left: 0; /* Remove left margin for the first dropdown */
+}
+
+.dropbtn {
+    background-color: transparent;
+    color: #000000;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: inherit; /* Inherit font size from parent */
+    display: flex;
+    align-items: center;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px); /* Position below the dropdown button with extra spacing */
+    left: 0;
+    min-width: 200px;
+    background-color: #f9f9f9;
+    /*box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);*/
+    z-index: 10;
+    font-family: 'Roboto', 'Yantramanav', Arial, sans-serif; /* Add this line */
+}
+
+/* Add invisible bridge to prevent dropdown from closing */
+.dropdown-content::before {
+    content: '';
+    position: absolute;
+    top: -10px; /* Cover the gap */
+    left: 0;
+    right: 0;
+    height: 10px; /* Same as the gap size */
+    background: transparent;
+}
+
+/* Fixed: Single rule for dropdown links with proper flexbox layout */
+.dropdown-content a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: #000000;
+    box-sizing: border-box;
+    border-bottom: 1px solid #000000;
+    background: none;
+    font-family: inherit;
+    transition: background 0.2s, color 0.2s;
+}
+
+.dropdown-content a:hover {
+    color: #06923E;
+    background: #f0f0f0;
+}
+
+.text-head {
+    flex: 1 1 auto;
+    text-align: left;
+    /* Optional: font-weight or font-size adjustments */
+}
+
+.right-arrow {
+    display: flex;
+    align-items: center;
+    margin-left: 1em; /* Controls gap between text and arrow */
+}
+
+.right-arrow svg {
+    width: 1em;
+    height: 1em;
+    min-width: 1em;
+    min-height: 1em;
+    max-width: 1.1em;
+    max-height: 1.1em;
+    vertical-align: middle;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Site Header Buttons */
+.site-header-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.search-button {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-size: inherit;
+}
+
+/* Search Icon */
+.search-button svg {
+    width: 1.2em;
+    height: 1.2em;
+    vertical-align: middle;
+    margin-right: 0.2em; /* Add some space between icon and text if any */
+}
+
+.search-button:hover {
+    background-color: #ddd;
+}
+
+/* Basic Hamburger Menu Styling */
+.Hamburger-menu {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px; /* Adjust padding as needed */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px; /* Adjust width as needed */
+    height: 20px; /* Adjust height as needed */
+    margin-left: 15px; /* Space between search and hamburger */
+}
+
+.Hamburger-menu .hamburger-line {
+    display: block;
+    height: 2px; /* Adjust thickness as needed */
+    width: 100%;
+    background-color: #000; /* Change color as needed */
+}
