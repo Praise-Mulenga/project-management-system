@@ -1,9 +1,15 @@
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
     margin: 20px 0;
     border: none;
-    table-layout: auto; /* Changed from fixed to auto for better responsiveness */
+    table-layout: auto;
 }
 
 th, td {
@@ -22,7 +28,7 @@ th {
 
 .undergraduate-item-title {
     display: flex;
-    flex-direction: column; /* Stack program name and major vertically */
+    flex-direction: column;
     align-items: flex-start;
 }
 
@@ -36,7 +42,8 @@ th {
     display: table-row;
 }
 
-.program-name, .program-major {
+.program-name,
+.program-major {
     margin: 0;
 }
 
@@ -46,10 +53,10 @@ th {
 
 .undergraduate-container {
     width: 100%;
-    max-width: 800px; /* Reduced max-width for better small-screen fit */
+    max-width: 1000px;
     margin: 0 auto;
     padding: 20px;
-    overflow-x: auto; /* Enable horizontal scrolling for container */
+    overflow-x: auto;
 }
 
 h1 {
@@ -57,37 +64,46 @@ h1 {
     color: #333;
 }
 
-/* Ensure consistent column widths */
-th:first-child, td:first-child {
+/* Column widths */
+th:first-child,
+td:first-child {
     width: 70%;
 }
 
-th:last-child, td:last-child {
+th:last-child,
+td:last-child {
     width: 30%;
 }
 
-/* Year toggle and semester table styles */
+/* Year Toggle */
 .year-toggle-container {
     margin: 20px 0;
+    text-align: center; 
 }
 
 .year-toggle-list {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    align-items: center;
     list-style: none;
     padding: 0;
     margin: 0 0 20px 0;
     border-bottom: 2px solid #000000;
-    flex-wrap: wrap; /* Allow wrapping on small screens */
 }
 
 .year-toggle-item {
     padding: 10px 20px;
+    margin: 5px 45px;
     cursor: pointer;
     font-weight: bold;
     color: #333;
+     border: 1px solid transparent;  
+     border-radius: 60px;
     transition: all 0.3s ease;
-    border-bottom: 2px solid transparent;
+    
 }
+
 
 .year-toggle-item:hover {
     background-color: #e0e0e0;
@@ -106,10 +122,11 @@ th:last-child, td:last-child {
     width: 100%;
     border-collapse: collapse;
     margin: 10px 0;
-    min-width: 300px; /* Prevent table from shrinking too much */
+    min-width: 300px;
 }
 
-.semester-table th, .semester-table td {
+.semester-table th,
+.semester-table td {
     padding: 10px;
     border-bottom: 1px solid #ccc;
     vertical-align: top;
@@ -137,29 +154,82 @@ th:last-child, td:last-child {
     font-size: 1.2em;
 }
 
-/* Responsive adjustments */
-@media screen and (max-width: 600px) {
+.overview-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    text-align: justify;
+}
+
+#overview-paragraph {
+    margin: 0;
+    max-width: 100%;
+    text-align: justify;
+}
+
+ 
+@media screen and (max-width: 1199px) {
     .undergraduate-container {
-        padding: 10px;
-    }
-
-    th, td {
-        padding: 8px; /* Reduce padding for smaller screens */
-    }
-
-    .semester-table th, .semester-table td {
-        padding: 6px;
-        font-size: 0.9em; /* Slightly smaller text */
+        padding: 15px;
     }
 
     .year-toggle-item {
-        padding: 8px 12px;
-        font-size: 0.9em;
-    }
-
-    .semester-table {
-        display: block;
-        overflow-x: auto; /* Enable horizontal scrolling for semester tables */
-        white-space: nowrap; /* Prevent text wrapping in tables */
+        padding: 10px 16px;
     }
 }
+
+
+/* 481px – 767px: Large Phones */
+@media screen and (max-width: 767px) {
+    h1 {
+        font-size: 1.4em;
+    }
+
+    .year-toggle-item {
+        font-size: 0.9em;
+        padding: 8px 12px;
+    }
+
+    .semester-table td,
+    .semester-table th {
+        font-size: 0.9em;
+        padding: 8px;
+    }
+
+    .overview-content {
+        height: auto;
+        padding: 10px;
+    }
+
+    #overview-paragraph {
+        padding: 0 10px;
+    }
+} 
+
+/* <=480px: Small Phones */
+@media screen and (max-width: 480px) {
+    .undergraduate-container {
+        padding: 0px;
+    }
+
+    .year-toggle-item {
+        font-size: 0.85em;
+        padding: 3px 8px;
+    }
+
+    .semester-table td,
+    .semester-table th {
+        font-size: 0.85em;
+        padding: 6px;
+    }
+
+    .year-content h4 {
+        font-size: 1em;
+    }
+
+    h1 {
+        font-size: 1.2em;
+    }
+}
+
