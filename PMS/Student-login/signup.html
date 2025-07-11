@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Create Account | UNZA Project Management System</title>
+</head>
+<body>
+    <form class="login-form">
+        <h2>Create Account</h2>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first-name" placeholder="First name" required>
+            </div>
+            <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last-name" placeholder="Last name" required>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="UNZA-CS email only" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. 097XXXXXXXX" required>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="computer-number">Computer Number</label>
+                <input type="text" id="computer-number" name="computer-number" placeholder="e.g. 21000000" required>
+            </div>
+            <div class="form-group program-group">
+                <label for="program">Program</label>
+                <div class="select-wrapper">
+                    <select id="program" name="program" required>
+                        <option value="">Select your program</option>
+                        <option value="BSc Computer Science">Computer Systems Engineering</option>
+                        <option value="BSc Information Technology">Computer Software Engineering</option>
+                        <option value="BSc Computer Engineering">Computer Network Engineering</option>
+                    </select>
+                    <span class="select-arrow">&#9662;</span>
+                </div>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a password" required>
+            </div>
+            <div class="form-group">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password" required>
+            </div>
+        </div>
+        <div class="account-actions">
+            <a href="index.html" class="create-account">Back to Login</a>
+            <button type="submit">Create Account</button>
+        </div>
+        <div class="divider">or</div>
+        <a href="#" class="google-signin">
+            <img src="https://developers.google.com/identity/images/g-logo.png" alt="Google logo" style="width:20px;vertical-align:middle;margin-right:8px;">Sign up with Google
+        </a>
+    </form>  
+</body>
+</html>

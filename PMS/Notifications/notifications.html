@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management System</title>
+    
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+    <!-- Sidebar Overlay for mobile -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="top-nav-left">
+            <button id="sidebarToggle" class="sidebar-toggle">
+                <img src="../Assets/menu_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Menu Icon">
+            </button>
+            <span class="top-nav-title">Project </span>
+        </div>
+        <div class="top-nav-right">
+                <img src="../Assets/account_circle_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Submission Icon" width="24" height="24">
+        </div>
+    </nav>
+
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <ul class="sidebar-menu">
+            <li data-title="Submission">
+                <a href="#" class="active">
+                    <div class="sidebar-link-icon">
+                        <img src="../Assets/assignment_add_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Submission Icon" width="24" height="24">
+                    </div>
+                    <div class="sidebar-link-title">Submission</div>
+                </a>
+            </li>
+            <li data-title="Dashboard">
+                <a href="#">
+                    <div class="sidebar-link-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 13H11V3H3V13ZM3 21H11V15H3V21ZM13 21H21V11H13V21ZM13 3V9H21V3H13Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="sidebar-link-title">Dashboard</div>
+                </a>
+            </li>
+            <li data-title="Messages">
+                <a href="#">
+                    <div class="sidebar-link-icon">
+                        <img src="../Assets/mail_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Messages Icon" width="24" height="24">
+                    </div>
+                    <div class="sidebar-link-title">Messages</div>
+                </a>
+            </li>
+            <li data-title="Notifications">
+                <a href="../Notifications/notifications.html">
+                    <div class="sidebar-link-icon">
+                        <img src="../Assets/notifications_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Messages Icon" width="24" height="24">
+                    </div>
+                    <div class="sidebar-link-title">Notifications</div>
+                </a>
+            </li>
+            <li data-title="Settings">
+                <a href="#">
+                    <div class="sidebar-link-icon">
+                        <img src="../Assets/settings_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Settings Icon" width="24" height="24">
+                    </div>
+                    <div class="sidebar-link-title">Settings</div>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Body Content Wrapper -->
+    <main class="main-body" id="mainBody">
+        <!-- Place your main content here -->
+        <div class="content-header">
+            <h1>Project Submission</h1>
+        </div>
+        <div class="content-header">
+            <h2>Getting Started</h2>
+            <p>Use the navigation menu to access different sections of the application. Click the menu button in the top left to collapse or expand the sidebar.</p>
+        </div>
+    </main>
+
+    <script>
+        // Get elements
+        const sidebarToggle = document.getElementById('sidebarToggle');
+        const sidebar = document.getElementById('sidebar');
+        const mainContent = document.getElementById('mainContent');
+        const sidebarOverlay = document.getElementById('sidebarOverlay');
+
+        // Check if we're on mobile
+        function isMobile() {
+            return window.innerWidth <= 768;
+        }
+
+        // Sidebar toggle functionality
+        sidebarToggle.addEventListener('click', function() {
+            if (isMobile()) {
+                // Mobile behavior - toggle sidebar visibility
+                sidebar.classList.toggle('show');
+                sidebarOverlay.classList.toggle('show');
+            } else {
+                // Desktop behavior - toggle sidebar collapse
+                sidebar.classList.toggle('collapsed');
+                mainContent.classList.toggle('expanded');
+            }
+        });
+
+        // Close sidebar when clicking overlay (mobile only)
+        sidebarOverlay.addEventListener('click', function() {
+            sidebar.classList.remove('show');
+            sidebarOverlay.classList.remove('show');
+        });
+
+        // Active link functionality
+        const sidebarLinks = document.querySelectorAll('.sidebar-menu a');
+        
+        sidebarLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Remove active class from all links
+                sidebarLinks.forEach(l => l.classList.remove('active'));
+                
+                // Add active class to clicked link
+                this.classList.add('active');
+                
+                // Close sidebar on mobile after clicking a link
+                if (isMobile()) {
+                    sidebar.classList.remove('show');
+                    sidebarOverlay.classList.remove('show');
+                }
+            });
+        });
+
+        // Sidebar hover-to-expand functionality (desktop only)
+        let sidebarWasCollapsedByHover = false;
+        
+        sidebar.addEventListener('mouseenter', function() {
+            if (!isMobile() && sidebar.classList.contains('collapsed')) {
+                sidebar.classList.remove('collapsed');
+                mainContent.classList.remove('expanded');
+                sidebarWasCollapsedByHover = true;
+            }
+        });
+        
+        sidebar.addEventListener('mouseleave', function() {
+            if (!isMobile() && sidebarWasCollapsedByHover) {
+                sidebar.classList.add('collapsed');
+                mainContent.classList.add('expanded');
+                sidebarWasCollapsedByHover = false;
+            }
+        });
+
+        // Handle responsive behavior
+        function handleResize() {
+            const wasMobile = sidebar.classList.contains('show');
+            
+            if (isMobile()) {
+                // Mobile setup
+                sidebar.classList.remove('collapsed');
+                mainContent.classList.remove('expanded');
+                if (!wasMobile) {
+                    sidebar.classList.remove('show');
+                    sidebarOverlay.classList.remove('show');
+                }
+            } else {
+                // Desktop setup
+                sidebar.classList.remove('show');
+                sidebarOverlay.classList.remove('show');
+                // Don't automatically collapse on desktop
+            }
+        }
+
+        // Initial check
+        handleResize();
+
+        // Listen for window resize
+        window.addEventListener('resize', handleResize);
+
+        // Close sidebar when pressing Escape key (mobile)
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && isMobile() && sidebar.classList.contains('show')) {
+                sidebar.classList.remove('show');
+                sidebarOverlay.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

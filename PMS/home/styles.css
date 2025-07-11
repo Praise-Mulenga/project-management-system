@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Yantramanav:wght@100;300;400;500;700;900&display=swap');
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Welcome-Container {
+    background: #fff;
+    border-radius: 16px;
+    padding: 2.5rem 2rem 2rem 2rem;
+    max-width: 420px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.Welcome-textbody {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.Welcome-Content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    background: url('https://upload.wikimedia.org/wikipedia/commons/4/4a/Logo_2013_Google.png') no-repeat center center/contain;
+    border-radius: 50%;
+    background-color: #e0ffe7;
+    margin-bottom: 0.5rem;
+    box-shadow: 0 2px 8px rgba(6,146,62,0.10);
+}
+
+.textArea {
+    font-size: 1.0rem;
+    font-weight: normal;
+    color: #222;
+    text-align: left;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.branches {
+    display: flex;
+    flex-direction: row;
+    gap: 0.8rem;
+    justify-content: flex-start;
+}
+
+.branches button {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 550;
+    border: none;
+    border-radius: 30px;
+    background-color: #d4fde5;
+    color: #06923E;
+    cursor: pointer;
+}
+
+.branches button:hover {
+    background-color: rgba(0, 214, 86, 0.5);
+    color: #06923E;
+}
+
+@media (max-width: 500px) {
+    .Welcome-Container {
+        flex-direction: column;
+        align-items: center;
+        padding: 1.2rem 0.5rem 1.5rem 0.5rem;
+        max-width: 95vw;
+    }
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+    .branches {
+        flex-direction: row;
+        margin-right: 0;
+        margin-top: 1.2rem;
+        justify-content: center; /* Center buttons on smaller screens */
+    }
+    .branches button {
+        font-size: 1rem;
+        padding: 0.6rem 1.2rem;
+    }
+}
